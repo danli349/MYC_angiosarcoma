@@ -1,0 +1,6 @@
+{
+  "coordFiles": [
+    "UMAP.coords.tsv.gz"
+  ],
+  "matrixFile": "my_interactive_portal/MYC_angiosarcoma/exprMatrix.tsv.gz"
+}

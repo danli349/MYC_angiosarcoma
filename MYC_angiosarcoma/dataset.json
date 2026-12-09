@@ -1,0 +1,431 @@
+{
+  "fileVersions": {
+    "inMeta": {
+      "fname": "/mnt/d/R/seurat/Angiosarcoma_sc/cb_workspace/cellbrowser_raw_data/meta.tsv",
+      "md5": "0c369fd644",
+      "size": 2634816,
+      "mtime": "2026-12-09 16:02:35"
+    },
+    "colors:cell_type": {
+      "fname": "/mnt/d/R/seurat/Angiosarcoma_sc/cb_workspace/cellbrowser_raw_data/cellbrowser_raw_data/cell_type_colors.tsv",
+      "md5": "875e376777",
+      "size": 373,
+      "mtime": "2026-12-09 15:39:58"
+    },
+    "outMeta": {
+      "fname": "my_interactive_portal/MYC_angiosarcoma/meta.tsv",
+      "md5": "0c369fd644",
+      "size": 2634816,
+      "mtime": "2026-12-09 16:02:38"
+    },
+    "inMatrix": {
+      "fname": "/mnt/d/R/seurat/Angiosarcoma_sc/cb_workspace/cellbrowser_raw_data/exprMatrix.tsv.gz",
+      "md5": "c4f42ca35e",
+      "size": 1051870046,
+      "mtime": "2026-12-09 15:53:27"
+    },
+    "exprMatrix": {
+      "fname": "my_interactive_portal/MYC_angiosarcoma/exprMatrix.json",
+      "md5": "093d3ade3b",
+      "size": 639676,
+      "mtime": "2026-12-09 16:07:25"
+    },
+    "outMatrix": {
+      "fname": "my_interactive_portal/MYC_angiosarcoma/exprMatrix.tsv.gz",
+      "md5": "c4f42ca35e",
+      "size": 1051870046,
+      "mtime": "2026-12-09 16:02:48"
+    },
+    "conf": {
+      "fname": "/mnt/d/R/seurat/Angiosarcoma_sc/cb_workspace/cellbrowser_raw_data/cellbrowser.conf",
+      "md5": "0daae5a602",
+      "size": 1081,
+      "mtime": "2026-12-09 15:10:14"
+    }
+  },
+  "sampleCount": 56630,
+  "matrixWasFiltered": false,
+  "metaFields": [
+    {
+      "name": "cellId",
+      "label": "cellId",
+      "type": "uniqueString",
+      "maxSize": 18,
+      "diffValCount": 56630,
+      "md5": "628448715d"
+    },
+    {
+      "name": "cell_type",
+      "label": "cell_type",
+      "type": "enum",
+      "colors": [
+        "8c3bff",
+        "018700",
+        "d60000",
+        "00acc6",
+        "97ff00",
+        "ff7ed1",
+        "6b004f",
+        "573b00",
+        "ffa52f",
+        "005659",
+        "0000dd",
+        "00fdcf",
+        "a17569",
+        "bcb6ff",
+        "95b577",
+        "645474",
+        "bf03b8",
+        "790000",
+        "0774d8"
+      ],
+      "valCounts": [
+        [
+          "Macrophage_M2",
+          10106
+        ],
+        [
+          "Tumor_1",
+          7633
+        ],
+        [
+          "CD8+_T_cell",
+          7568
+        ],
+        [
+          "Tumor_2",
+          5908
+        ],
+        [
+          "Tumor_3",
+          4061
+        ],
+        [
+          "Tumor_5",
+          3852
+        ],
+        [
+          "Tumor_4",
+          3262
+        ],
+        [
+          "Tumor_6",
+          3056
+        ],
+        [
+          "NK_cell",
+          2701
+        ],
+        [
+          "CD4+_T_cell",
+          2164
+        ],
+        [
+          "T_cell_other",
+          1973
+        ],
+        [
+          "Dendritic_cell",
+          1629
+        ],
+        [
+          "Macrophage_M1",
+          1096
+        ],
+        [
+          "Plasmacytoid_dendritic",
+          472
+        ],
+        [
+          "Fibroblast",
+          390
+        ],
+        [
+          "Endothelial",
+          258
+        ],
+        [
+          "Neutrophil",
+          256
+        ],
+        [
+          "B_cell",
+          152
+        ],
+        [
+          "Mast_cell",
+          93
+        ]
+      ],
+      "arrType": "Uint8",
+      "diffValCount": 19,
+      "md5": "ed3254197f"
+    },
+    {
+      "name": "sample",
+      "label": "sample",
+      "type": "enum",
+      "valCounts": [
+        [
+          "NoDox_6d",
+          15627
+        ],
+        [
+          "NoDox_2d",
+          13941
+        ],
+        [
+          "Dox_0d",
+          13764
+        ],
+        [
+          "NoDox_4d",
+          13298
+        ]
+      ],
+      "arrType": "Uint8",
+      "diffValCount": 4,
+      "md5": "9491f5957a"
+    },
+    {
+      "name": "replicate",
+      "label": "replicate",
+      "type": "enum",
+      "valCounts": [
+        [
+          "NoDox_2d_2",
+          8412
+        ],
+        [
+          "NoDox_4d_1",
+          7386
+        ],
+        [
+          "NoDox_6d_5",
+          6400
+        ],
+        [
+          "NoDox_4d_2",
+          5912
+        ],
+        [
+          "Dox_0d_3",
+          5716
+        ],
+        [
+          "NoDox_2d_1",
+          5529
+        ],
+        [
+          "Dox_0d_1",
+          5430
+        ],
+        [
+          "NoDox_6d_4",
+          4837
+        ],
+        [
+          "NoDox_6d_3",
+          4390
+        ],
+        [
+          "Dox_0d_2",
+          2618
+        ]
+      ],
+      "arrType": "Uint8",
+      "diffValCount": 10,
+      "md5": "05a58359c2"
+    }
+  ],
+  "matrixArrType": "Float32",
+  "labelField": "cell_type",
+  "coords": [
+    {
+      "name": "coords_0",
+      "shortLabel": "UMAP",
+      "md5": "9681a591a4",
+      "gzip": true,
+      "minX": -6.554192,
+      "maxX": 19.620148,
+      "minY": -7.512066,
+      "maxY": 17.659151,
+      "type": "Float32",
+      "textFname": "UMAP.coords.tsv.gz",
+      "labelMd5": "d41d8cd98f"
+    }
+  ],
+  "hasFiles": [
+    "datasetDesc"
+  ],
+  "topMarkers": {
+    "CD8+_T_cell": [
+      "Nkg7"
+    ],
+    "Macrophage_M2": [
+      "Ctss"
+    ],
+    "Tumor_1": [
+      "Bzw2"
+    ],
+    "Tumor_2": [
+      "Npm1"
+    ],
+    "Tumor_3": [
+      "Nrxn3"
+    ],
+    "Tumor_5": [
+      "Map1b"
+    ],
+    "Tumor_4": [
+      "Nedd4"
+    ],
+    "NK_cell": [
+      "Ptprc"
+    ],
+    "Tumor_6": [
+      "Pcdh7"
+    ],
+    "CD4+_T_cell": [
+      "H2-K1"
+    ],
+    "T_cell_other": [
+      "Arhgap15"
+    ],
+    "Dendritic_cell": [
+      "Tmsb4x"
+    ],
+    "Macrophage_M1": [
+      "Fcer1g"
+    ],
+    "Plasmacytoid_dendritic": [
+      "Siglech"
+    ],
+    "Fibroblast": [
+      "Sparc"
+    ],
+    "Neutrophil": [
+      "Srgn"
+    ],
+    "Endothelial": [
+      "Col4a1"
+    ],
+    "B_cell": [
+      "Cd74"
+    ],
+    "Mast_cell": [
+      "Cpa3"
+    ]
+  },
+  "markers": [
+    {
+      "name": "markers_0",
+      "shortLabel": "Cluster Markers",
+      "clusterList": [
+        "CD8+_T_cell",
+        "Macrophage_M2",
+        "Tumor_1",
+        "Tumor_2",
+        "Tumor_3",
+        "Tumor_5",
+        "Tumor_4",
+        "NK_cell",
+        "Tumor_6",
+        "CD4+_T_cell",
+        "T_cell_other",
+        "Dendritic_cell",
+        "Macrophage_M1",
+        "Plasmacytoid_dendritic",
+        "Fibroblast",
+        "Neutrophil",
+        "Endothelial",
+        "B_cell",
+        "Mast_cell"
+      ]
+    }
+  ],
+  "quickGenes": [
+    [
+      "Nkg7",
+      "CD8+_T_cell"
+    ],
+    [
+      "Ctss",
+      "Macrophage_M2"
+    ],
+    [
+      "Bzw2",
+      "Tumor_1"
+    ],
+    [
+      "Npm1",
+      "Tumor_2"
+    ],
+    [
+      "Nrxn3",
+      "Tumor_3"
+    ],
+    [
+      "Map1b",
+      "Tumor_5"
+    ],
+    [
+      "Nedd4",
+      "Tumor_4"
+    ],
+    [
+      "Ptprc",
+      "NK_cell"
+    ],
+    [
+      "Pcdh7",
+      "Tumor_6"
+    ],
+    [
+      "H2-K1",
+      "CD4+_T_cell"
+    ],
+    [
+      "Arhgap15",
+      "T_cell_other"
+    ],
+    [
+      "Tmsb4x",
+      "Dendritic_cell"
+    ],
+    [
+      "Fcer1g",
+      "Macrophage_M1"
+    ],
+    [
+      "Siglech",
+      "Plasmacytoid_dendritic"
+    ],
+    [
+      "Sparc",
+      "Fibroblast"
+    ],
+    [
+      "Srgn",
+      "Neutrophil"
+    ],
+    [
+      "Col4a1",
+      "Endothelial"
+    ],
+    [
+      "Cd74",
+      "B_cell"
+    ],
+    [
+      "Cpa3",
+      "Mast_cell"
+    ]
+  ],
+  "shortLabel": "MYC_angiosarcoma",
+  "defColorField": "cell_type",
+  "name": "MYC_angiosarcoma",
+  "firstBuildTime": "2026-12-09T11:07:34.082701",
+  "lastBuildTime": "2026-12-09T11:07:34.082755",
+  "md5": "58ac6b509e"
+}

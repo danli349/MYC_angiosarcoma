@@ -1,0 +1,30 @@
+{
+  "name": "MYC_angiosarcoma",
+  "shortLabel": "MYC_angiosarcoma",
+  "exprMatrix": "exprMatrix.tsv.gz",
+  "meta": "meta.tsv",
+  "geneIdType": "auto",
+  "defColorField": "cell_type",
+  "labelField": "cell_type",
+  "enumFields": [
+    "cell_type"
+  ],
+  "coords": [
+    {
+      "file": "/mnt/d/R/seurat/Angiosarcoma_sc/cb_workspace/cellbrowser_raw_data/umap_coords.tsv",
+      "shortLabel": "UMAP"
+    }
+  ],
+  "markers": [
+    {
+      "file": "/mnt/d/R/seurat/Angiosarcoma_sc/cb_workspace/cellbrowser_raw_data/markers.tsv",
+      "shortLabel": "Cluster Markers"
+    }
+  ],
+  "quickGenesFile": "quickGenes.tsv",
+  "colors": {
+    "leiden_r1": "cellbrowser_raw_data/leiden_r1_colors.tsv",
+    "cell_type": "cellbrowser_raw_data/cell_type_colors.tsv"
+  },
+  "inDir": "cellbrowser_raw_data"
+}
