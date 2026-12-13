@@ -23,7 +23,6 @@
   ],
   "quickGenesFile": "quickGenes.tsv",
   "colors": {
-    "leiden_r1": "cellbrowser_raw_data/leiden_r1_colors.tsv",
     "cell_type": "cellbrowser_raw_data/cell_type_colors.tsv"
   },
   "inDir": "cellbrowser_raw_data"
